@@ -1,0 +1,16 @@
+{
+  "study_id": "AS-015",
+  "files": {
+    "code/reproduce_as015_audit.py": "e8ce3efb8833fc35f01c643212aed2b9a9ab703f0e1353e59035097117731c4b",
+    "data/dr4_as015_audit_summary.json": "77423aeb3695cc96a96f5003fcb36c7735dea0001441c45fe0c00e096601648b",
+    "data/dr4_vst_16_eastern_erass1_blind_targets.csv": "4396226265705c717f0911f9cced045875284d2c1fdddac3e6dafa45c5cae848",
+    "data/dr4_vst_99_coherent_44s_subms_catalog.csv": "67ae87fc7ecd0f215f383d8e47b09e20524103f28a4d70408ab3318b31e4bffb",
+    "data/dr4_vst_99_incoherent_controls.csv": "59b59e13c02a7290f947525c133d52f4122f1a23e5c503bafb208ad2cc7699cd",
+    "data/dr4_vst_allsky_8p39m_freq_hist_0p1.csv": "8844928fba1851d9f5997cc26bc5c5ac542a5f40cd5076904899aa6bfead9b5c",
+    "data/dr4_vst_basic_angle_harmonics_k1_18.csv": "d6e34886f74d97c333113baf2f2c8cff0cb038f8ee1c359023927baa4928122d",
+    "figures/fig1_dr4_vst_basic_angle_convergents.png": "23089afa99e91872aaaf3fddea95244967d79e8de62d843c3c6dcdb8326153da",
+    "figures/fig2_dr4_44s_abbe_xray_purity_and_wd_pulsars.png": "65a4215b1b4bbe103b3246a88522f1220b451423bef9c41938cc464f64d80e00",
+    "LICENSE": "a7248c3ba0e54c849c1b8308a597476e05cedd48b0956d0d7fc9240379871732",
+    "README.md": "0b6828da52766c9a55eff054490dce1083f3a940db8111b1ad2bc9f56b55d11d"
+  }
+}
