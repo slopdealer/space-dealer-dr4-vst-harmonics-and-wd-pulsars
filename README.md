@@ -1,4 +1,6 @@
-# Space Dealer AS-015: Continued-Fraction Basic-Angle Spin Harmonics Across 8.39 Million Gaia DR4 `vari_short_timescale` Sources and a 100%-Pure 44-Second Intra-Transit X-Ray Compact-Binary Detector
+# The 6-hour spin-harmonic comb in 8.39 million Gaia DR4 short-timescale frequencies, and a 44-second flicker selection that recovers known cataclysmic variables (AS-015)
+
+> **Wording revised 9 December 2026.** The title and summary now state what was measured and credit earlier work. Earlier archived versions keep the title they were published under.
 
 **Author:** Sean Russell (Space Dealer, Slop Dealer Research Institute, Perth, WA, Australia)  
 **Published:** 2026-12-07  
@@ -15,7 +17,7 @@
    - **Western `eRASS1` calibration:** **`47 / 47` (`100.0%`)** are confirmed `eRASS1` X-ray sources versus **`0 / 99` (`0.0%`)** in a matched incoherent control sample (`fov_abbe >= 0.85`, **Fisher exact `p = 2.05e-39`**; `78 / 99` vs `0 / 99` across all 99 including `bp_rp = NULL`, `p = 6.17e-36`).
    - **100% blind white-dwarf pulsar recall:** Recovers **`AR Sco`** at Rank #1 (`fov_abbe = 0.2476`, `eRASS1 + 2RXS + NVSS`), **`eRASSU J1912-4410`** at Rank #9 (`fov_abbe = 0.3673`, `eRASS1`), and radio-emitting asynchronous polar **`IGR J19552+0044`** at Rank #13 (`2RXS`), alongside `EX Hya`, `RX J0153-59`, `V496 UMa`, `IP Peg`, `VZ Scl`, and `TY PsA`.
    - **Spin-harmonic immunity & Gaia CV classifier blind spot:** Even among real X-ray-confirmed compact binaries, `47.5%` (`47/99`) have their reported frequency hijacked onto `4k d^-1` yet show identical X-ray purity (`37/47 = 78.7%` vs `41/52 = 78.8%`). Meanwhile, Gaia's `vari_classifier_result` misses `41.0%` (`32/78`) of these X-ray systems (`24` completely `NULL`, including `AR Sco` itself and `IGR J19552+0044`).
-   - **Eastern `eRASS1`-blind harvest:** Delivers `16` X-ray-unobserved Eastern-hemisphere systems (`100%` expected magnetic compact binaries from the `47/47` Western calibration), led by red `WD+M` bridge photometric twin `DR4 4223502720986764672` (`BP-RP = 1.71`, `M_G = 10.31`, `G - W1 = 4.24`, `P = 3.73 hr`).
+   - **Eastern `eRASS1`-blind harvest:** Delivers `16` X-ray-unobserved Eastern-hemisphere systems (15 of 16 already have catalogue entries, 14 as known cataclysmic variables; the all-sky X-ray rate of this selection is `78/99`), led by red `WD+M` bridge photometric twin `DR4 4223502720986764672` (`BP-RP = 1.71`, `M_G = 10.31`, `G - W1 = 4.24`, `P = 3.73 hr`).
 
 ## Quick Verification
 
@@ -57,3 +59,7 @@ Where the text above describes one of these objects as uncatalogued, new, absent
 | `4081456229692331264` | WD-Pulsar DR4 331264 | Gaia20ebw | AAVSO VSX | UG+E | 1.16 |
 | `4223502720986764672` | WD-Pulsar DR4 764672 | Gaia DR3 4223502720986764672 | AAVSO VSX | VAR; period 0.1556 d | 0.18 |
 | `4472788803304480896` | WD-Pulsar DR4 480896 | DDE 202 | AAVSO VSX | NL | 0.33 |
+
+## Acknowledgements
+
+This work uses public data from the European Space Agency mission Gaia, processed by the Gaia Data Processing and Analysis Consortium (DPAC); the eROSITA all-sky survey (eRASS1) on the Spectrum-Roentgen-Gamma mission; the Two Micron All Sky Survey; the Zwicky Transient Facility; the SIMBAD database and the VizieR catalogue service, operated at CDS, Strasbourg; the AAVSO International Variable Star Index (VSX); the Sloan Digital Sky Survey; the All-Sky Automated Survey for Supernovae; the Multiple Star Catalog (Tokovinin); the NVSS, FIRST, VLASS and LoTSS radio surveys. Earlier designations and papers for individual objects are credited in the tables and notes above.
