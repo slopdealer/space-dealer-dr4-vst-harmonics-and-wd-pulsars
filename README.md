@@ -6,6 +6,8 @@
 
 > **Correction notice (9 December 2026).** 10 objects are relabelled after a SIMBAD re-check; prior designations are credited for 1 catalogued object. See the [notice at the end of this file](#correction-notice-9-december-2026) and `data/prior_identifications_20261209.csv`. The text, tables and figures of this release are otherwise unchanged, and the archived Zenodo record predates this notice.
 
+> **Note (9 December 2026).** Some objects in this study have existing catalogue entries that the text does not mention. See [Further catalogue entries](#further-catalogue-entries-9-december-2026) below.
+
 ## Headline Findings
 
 1. **Number Theory in Gaia DR4 Photometry (All `8,386,659` `vari_short_timescale` Sources):** Across the entire `8,386,659`-star catalog (`1.0-72.0 d^-1`), **`52.23%` (`4,380,204`)** sit within `+/-0.50 d^-1` of Gaia's 6.00-hour spin harmonics `4k d^-1` (`41.13%` within `+/-0.25 d^-1`). Harmonic occupancy anti-correlates sharply with the basic-angle phase mismatch `|k * 106.5 deg mod 360 deg|` (**Spearman `rho = -0.8308`, `p = 1.96e-5`**), peaking on the continued-fraction convergents of `106.5 / 360 = 71 / 240` (`k = 3, 7, 10, 17` -> `12, 28, 40, 68 d^-1`, swallowing **`2,876,804` stars = `34.30%`** alone, with a **`33.6x`** ratio between constructive `k = 17` at `10.5 deg` and destructive anti-phase `k = 12` at `162.0 deg`).
@@ -40,3 +42,18 @@ An error was found in the automated SIMBAD lookup used across this programme: it
 | `4485786821746343680` | WD-Pulsar DR4 343680 | SDSS J174045.85+060351.0 | cataclysmic variable | 9 | **Known Object (Independent Recovery).** Already in the literature as hard X-ray selected cataclysmic variable SDSS J174045.85+060351.0 (SIMBAD: SDSS J174045.85+060351.0, 9 references). This row is an independent recovery, not a new discovery. |
 | `2818311909906928384` | WD-Pulsar DR4 928384 | CRTS J231330.8+165416 | cataclysmic variable | 9 | **Known Object (Independent Recovery).** Already in the literature as magnetic CV / polar CRTS J231330.8+165416 (SIMBAD: CRTS J231330.8+165416, 9 references). This row is an independent recovery, not a new discovery. |
 | `4081456229692331264` | WD-Pulsar DR4 331264 | Gaia DR3 4081456229692331264 | emission-line star | 2 | Status unchanged. |
+
+## Further catalogue entries (9 December 2026)
+
+The SIMBAD re-check recorded elsewhere in this file searched within 3 arcseconds of the Gaia 2016 position. That radius misses stars with large proper motions, and that re-check did not include the variable-star catalogues. A further check run on the same day found the additional entries below. The check searched SIMBAD at the year-2000 position of each star and matched positions against AAVSO VSX, the ASAS-SN variable star catalogue, the ZTF catalogue of periodic variables (Chen et al. 2020) and the Multiple Star Catalog (Tokovinin 2018).
+
+Where the text above describes one of these objects as uncatalogued, new, absent from VSX or unclassified, this table supersedes that description. The measurements reported in this study are not changed by this section.
+
+| Gaia DR4 source ID | Name used in this study | Existing entry | Catalogue | Listed type | Separation (arcsec) |
+|---|---|---|---|---|---|
+| `1876080511335286784` | WD-Pulsar DR4 286784 | CRTS J223958.2+231837 | SIMBAD | cataclysmic variable; 5 references | 4.08 |
+| `1876080511335286784` | WD-Pulsar DR4 286784 | CSS 090826:223958+231837 | AAVSO VSX | AM:; period 0.061123 d | 0.18 |
+| `2050830910864855808` | WD-Pulsar DR4 855808 | MGAB-V1198 | AAVSO VSX | CV | 0.22 |
+| `4081456229692331264` | WD-Pulsar DR4 331264 | Gaia20ebw | AAVSO VSX | UG+E | 1.16 |
+| `4223502720986764672` | WD-Pulsar DR4 764672 | Gaia DR3 4223502720986764672 | AAVSO VSX | VAR; period 0.1556 d | 0.18 |
+| `4472788803304480896` | WD-Pulsar DR4 480896 | DDE 202 | AAVSO VSX | NL | 0.33 |
