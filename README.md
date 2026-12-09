@@ -10,6 +10,8 @@
 
 > **Note (9 December 2026).** Some objects in this study have existing catalogue entries that the text does not mention. See [Further catalogue entries](#further-catalogue-entries-9-december-2026) below.
 
+> **Standard checks notice (9 December 2026).** Notes are added for 2 objects. See the [notice in this file](#standard-checks-notice-9-december-2026) and `data/standard_checks_20261209.csv`. The text, tables and figures of this release are otherwise unchanged, and the archived Zenodo record predates this notice.
+
 ## Headline Findings
 
 1. **Number Theory in Gaia DR4 Photometry (All `8,386,659` `vari_short_timescale` Sources):** Across the entire `8,386,659`-star catalog (`1.0-72.0 d^-1`), **`52.23%` (`4,380,204`)** sit within `+/-0.50 d^-1` of Gaia's 6.00-hour spin harmonics `4k d^-1` (`41.13%` within `+/-0.25 d^-1`). Harmonic occupancy anti-correlates sharply with the basic-angle phase mismatch `|k * 106.5 deg mod 360 deg|` (**Spearman `rho = -0.8308`, `p = 1.96e-5`**), peaking on the continued-fraction convergents of `106.5 / 360 = 71 / 240` (`k = 3, 7, 10, 17` -> `12, 28, 40, 68 d^-1`, swallowing **`2,876,804` stars = `34.30%`** alone, with a **`33.6x`** ratio between constructive `k = 17` at `10.5 deg` and destructive anti-phase `k = 12` at `162.0 deg`).
@@ -59,6 +61,15 @@ Where the text above describes one of these objects as uncatalogued, new, absent
 | `4081456229692331264` | WD-Pulsar DR4 331264 | Gaia20ebw | AAVSO VSX | UG+E | 1.16 |
 | `4223502720986764672` | WD-Pulsar DR4 764672 | Gaia DR3 4223502720986764672 | AAVSO VSX | VAR; period 0.1556 d | 0.18 |
 | `4472788803304480896` | WD-Pulsar DR4 480896 | DDE 202 | AAVSO VSX | NL | 0.33 |
+
+## Standard checks notice (9 December 2026)
+
+Every catalogue object of this programme has been re-examined with a set of standard astronomical checks: orbit and velocity consistency, lens geometry, contamination of the image by neighbouring sources, and comparison with catalogues published by other groups. 2 objects of this study are affected: for **2** a note is added and the status is unchanged. The text, tables and figures of this release are otherwise unchanged from the original publication. Machine-readable copy: `data/standard_checks_20261209.csv`. The corrected object catalogue is at https://slopdealer.com/research/catalog/.
+
+| Gaia DR4 source ID | Name in this study | Status | Note |
+| --- | --- | --- | --- |
+| `4051209249078135296` | WD-Pulsar DR4 135296 | Unchanged: Gold Discovery | A Gaia source 0.15 arcsec away and 0.3 mag brighter, one of 8 within 6 arcsec, may contribute the variability. 8 neighbouring Gaia sources lie within 4 arcsec (the closest 0.15 arcsec away, 0.11 mag brighter), close enough for blended light to affect this object's photometry. |
+| `4081456229692331264` | WD-Pulsar DR4 331264 | Unchanged: Under Review (Known Object) | Listed in AAVSO VSX as Gaia20ebw, an eclipsing dwarf nova (type UG+E). 2 neighbouring Gaia sources lie within 4 arcsec (the closest 1.54 arcsec away, 2.21 mag fainter), close enough for blended light to affect this object's photometry. |
 
 ## Acknowledgements
 
