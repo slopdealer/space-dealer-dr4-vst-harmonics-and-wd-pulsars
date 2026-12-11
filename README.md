@@ -12,6 +12,8 @@
 
 > **Standard checks notice (9 December 2026).** Notes are added for 2 objects. See the [notice in this file](#standard-checks-notice-9-december-2026) and `data/standard_checks_20261209.csv`. The text, tables and figures of this release are otherwise unchanged. Archived versions before 1.1.0 predate this notice.
 
+> **Catalogue audit notice (11 December 2026).** 1 object gets a correction or a credit to earlier catalogue entries, with its status unchanged. See the [notice in this file](#catalogue-audit-notice-11-december-2026) and `data/catalogue_audit_20261211.csv`. The archived versions before this one predate the notice.
+
 ## Headline Findings
 
 1. **Number Theory in Gaia DR4 Photometry (All `8,386,659` `vari_short_timescale` Sources):** Across the entire `8,386,659`-star catalog (`1.0-72.0 d^-1`), **`52.23%` (`4,380,204`)** sit within `+/-0.50 d^-1` of Gaia's 6.00-hour spin harmonics `4k d^-1` (`41.13%` within `+/-0.25 d^-1`). Harmonic occupancy anti-correlates sharply with the basic-angle phase mismatch `|k * 106.5 deg mod 360 deg|` (**Spearman `rho = -0.8308`, `p = 1.96e-5`**), peaking on the continued-fraction convergents of `106.5 / 360 = 71 / 240` (`k = 3, 7, 10, 17` -> `12, 28, 40, 68 d^-1`, swallowing **`2,876,804` stars = `34.30%`** alone, with a **`33.6x`** ratio between constructive `k = 17` at `10.5 deg` and destructive anti-phase `k = 12` at `162.0 deg`).
@@ -70,6 +72,16 @@ Every catalogue object of this programme has been re-examined with a set of stan
 | --- | --- | --- | --- |
 | `4051209249078135296` | WD-Pulsar DR4 135296 | Unchanged: Gold Discovery | A Gaia source 0.15 arcsec away and 0.3 mag brighter, one of 8 within 6 arcsec, may contribute the variability. 8 neighbouring Gaia sources lie within 4 arcsec (the closest 0.15 arcsec away, 0.11 mag brighter), close enough for blended light to affect this object's photometry. |
 | `4081456229692331264` | WD-Pulsar DR4 331264 | Unchanged: Under Review (Known Object) | Listed in AAVSO VSX as Gaia20ebw, an eclipsing dwarf nova (type UG+E). 2 neighbouring Gaia sources lie within 4 arcsec (the closest 1.54 arcsec away, 2.21 mag fainter), close enough for blended light to affect this object's photometry. |
+
+## Catalogue audit notice (11 December 2026)
+
+Every published object was checked again against SIMBAD, the Gaia DR3 variability, classification and orbit tables, AAVSO VSX, ASAS-SN, the ZTF and ATLAS variable catalogues, the Multiple Star Catalog, the Washington Double Star Catalog, SB9, Milliquas, the Kepler and TESS eclipsing-binary catalogues, a position sweep of recent VizieR catalogues and Zenodo. 1 object gets a correction or a credit to earlier catalogue entries, with its status unchanged.
+
+Machine-readable copy: `data/catalogue_audit_20261211.csv`. The corrected object catalogue is at https://slopdealer.com/research/catalog/.
+
+| Gaia DR4 source ID | Name in this study | Status | What the catalogues show |
+| --- | --- | --- | --- |
+| `4223502720986764672` | WD-Pulsar DR4 764672 | Gold Discovery | Ranaivomanana et al. (2025) group this star with cataclysmic variables in their study of the region between the main sequence and the white dwarf sequence. A cataclysmic variable is the main alternative to a white dwarf pulsar. |
 
 ## Acknowledgements
 
