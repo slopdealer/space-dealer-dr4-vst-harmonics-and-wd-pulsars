@@ -11,6 +11,7 @@
     "figures/fig1_dr4_vst_basic_angle_convergents.png": "23089afa99e91872aaaf3fddea95244967d79e8de62d843c3c6dcdb8326153da",
     "figures/fig2_dr4_44s_abbe_xray_purity_and_wd_pulsars.png": "65a4215b1b4bbe103b3246a88522f1220b451423bef9c41938cc464f64d80e00",
     "LICENSE": "a7248c3ba0e54c849c1b8308a597476e05cedd48b0956d0d7fc9240379871732",
-    "README.md": "3a98d4db2067ff7c6af1a83ccb3f144120a9954dd3c18d4480b96c76d405bb08"
+    "README.md": "3a98d4db2067ff7c6af1a83ccb3f144120a9954dd3c18d4480b96c76d405bb08",
+    "data/catalogue_audit_20261211.csv": "374451d2e937dfdf5340dade1d45a722fadab1b05f26d3f555f14f69d21783bc"
   }
 }
